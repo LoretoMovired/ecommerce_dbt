@@ -13,7 +13,8 @@ models:
       - name: segment
         tests:
           - accepted_values:
-              values: ["Premium", "Standard", "Basic", "Vip", "Sin segmento"]
+              arguments:
+                values: ["Premium", "Standard", "Basic", "Vip", "Sin segmento"]
 
   - name: stg_products
     columns:
